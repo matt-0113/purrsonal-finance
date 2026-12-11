@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cat paw print, one colour; tinted where used (Cat mode backgrounds and today's stamp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF000000"
+        android:pathData="M12,12.5 C15.3,12.5 18,15.4 18,18 C18,20 16.4,21 14.6,20.6 C13.4,20.3 12.7,19.9 12,19.9 C11.3,19.9 10.6,20.3 9.4,20.6 C7.6,21 6,20 6,18 C6,15.4 8.7,12.5 12,12.5 Z" />
+    <group android:rotation="-20" android:pivotX="5.2" android:pivotY="11.2">
+        <path android:fillColor="#FF000000" android:pathData="M3.1,11.2 a2.1,2.6 0 1,0 4.2,0 a2.1,2.6 0 1,0 -4.2,0 Z" />
+    </group>
+    <group android:rotation="-8" android:pivotX="9.2" android:pivotY="6.8">
+        <path android:fillColor="#FF000000" android:pathData="M7,6.8 a2.2,2.8 0 1,0 4.4,0 a2.2,2.8 0 1,0 -4.4,0 Z" />
+    </group>
+    <group android:rotation="8" android:pivotX="14.8" android:pivotY="6.8">
+        <path android:fillColor="#FF000000" android:pathData="M12.6,6.8 a2.2,2.8 0 1,0 4.4,0 a2.2,2.8 0 1,0 -4.4,0 Z" />
+    </group>
+    <group android:rotation="20" android:pivotX="18.8" android:pivotY="11.2">
+        <path android:fillColor="#FF000000" android:pathData="M16.7,11.2 a2.1,2.6 0 1,0 4.2,0 a2.1,2.6 0 1,0 -4.2,0 Z" />
+    </group>
+</vector>

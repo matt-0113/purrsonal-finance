@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ginger cat with dollar-sign eyes. Content stays inside the 66dp safe zone of the 108dp canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#F08A3C" android:pathData="M31,52 L33,27 L50,40 Z" />
+    <path android:fillColor="#F08A3C" android:pathData="M77,52 L75,27 L58,40 Z" />
+    <path android:fillColor="#F7B3A6" android:pathData="M35,46 L36.5,33 L45.5,40.5 Z" />
+    <path android:fillColor="#F7B3A6" android:pathData="M73,46 L71.5,33 L62.5,40.5 Z" />
+    <path android:fillColor="#F08A3C" android:pathData="M54,38 C70,38 80,47 80,60 C80,73 68,81 54,81 C40,81 28,73 28,60 C28,47 38,38 54,38 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,49 A8,8 0 1,1 43.99,49 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,49 A8,8 0 1,1 63.99,49 Z" />
+    <path
+        android:pathData="M47,53.5 C46.5,52.5 45.4,52 44,52 C42.2,52 41,53 41,54.5 C41,56.3 42.6,56.7 44,57 C45.6,57.3 47,57.9 47,59.6 C47,61.1 45.8,62 44,62 C42.5,62 41.4,61.4 41,60.4 M44,50.5 L44,63.5"
+        android:strokeColor="#1B873F" android:strokeWidth="1.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path
+        android:pathData="M67,53.5 C66.5,52.5 65.4,52 64,52 C62.2,52 61,53 61,54.5 C61,56.3 62.6,56.7 64,57 C65.6,57.3 67,57.9 67,59.6 C67,61.1 65.8,62 64,62 C62.5,62 61.4,61.4 61,60.4 M64,50.5 L64,63.5"
+        android:strokeColor="#1B873F" android:strokeWidth="1.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#E8697D" android:pathData="M51.5,67 L56.5,67 L54,70 Z" />
+    <path
+        android:pathData="M54,70 Q52,73.5 49,72 M54,70 Q56,73.5 59,72"
+        android:strokeColor="#5A3A22" android:strokeWidth="1.4" android:strokeLineCap="round" />
+    <path
+        android:pathData="M41,67 L27,64 M41,70 L27,71 M67,67 L81,64 M67,70 L81,71"
+        android:strokeColor="#5A3A22" android:strokeWidth="1.2" android:strokeLineCap="round" />
+</vector>

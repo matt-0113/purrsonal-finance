@@ -1,0 +1,21 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.cxx/
+
+# Release signing (never commit)
+keystore.properties
+*.jks
+*.keystore
+
+# Personal files: kept on disk, never published
+/docs/
+/AGENTS.md
+/CLAUDE.md
+/.agents/
+/.claude/
+/skills-lock.json
